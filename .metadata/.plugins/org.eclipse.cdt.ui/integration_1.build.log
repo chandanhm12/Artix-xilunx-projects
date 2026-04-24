@@ -1,0 +1,25 @@
+11:35:58 **** Auto Build of configuration Debug for project integration_1 ****
+make all 
+'Building file: ../src/i2c_full_write_read.c'
+'Invoking: MicroBlaze gcc compiler'
+mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/i2c_full_write_read.o" -I../../integration_1_bsp/microblaze_0/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/i2c_full_write_read.d" -MT"src/i2c_full_write_read.o" -o "src/i2c_full_write_read.o" "../src/i2c_full_write_read.c"
+../src/i2c_full_write_read.c: In function 'UART_Page_Select':
+../src/i2c_full_write_read.c:315:28: warning: implicit declaration of function 'atoi' [-Wimplicit-function-declaration]
+                 int page = atoi(rx_buffer);
+                            ^~~~
+'Finished building: ../src/i2c_full_write_read.c'
+' '
+'Building target: integration_1.elf'
+'Invoking: MicroBlaze gcc linker'
+mb-gcc -Wl,-T -Wl,../src/lscript.ld -L../../integration_1_bsp/microblaze_0/lib -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "integration_1.elf"  ./src/helloworld.o ./src/i2c_full_write_read.o ./src/ii2c.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: integration_1.elf'
+' '
+'Invoking: MicroBlaze Print Size'
+mb-size integration_1.elf  |tee "integration_1.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  15760	    668	   3292	  19720	   4d08	integration_1.elf
+'Finished building: integration_1.elf.size'
+' '
+
+11:36:01 Build Finished (took 2s.671ms)
+

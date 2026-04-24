@@ -1,0 +1,48 @@
+version = "1.0";
+clients =
+(
+	{ client_name = "project"; 
+		rules = (
+			{
+				context="software_version_and_target_device";
+				xml_map="software_version_and_target_device";
+				html_map="software_version_and_target_device";
+				html_format="UserEnvStyle";
+			},
+			{
+				context="user_environment";
+				xml_map="user_environment";
+				html_map="user_environment";
+				html_format="UserEnvStyle";
+			}
+		);
+     },
+	{ client_name = "sdk"; 
+		rules = (
+			{
+				context="sdk\\\\hardware/1776848204533";
+				xml_map="sdk\\\\hardware/1776848204533";
+				html_map="sdk\\\\hardware/1776848204533";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\bsp/1776848211653";
+				xml_map="sdk\\\\bsp/1776848211653";
+				html_map="sdk\\\\bsp/1776848211653";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\application/1776848241650";
+				xml_map="sdk\\\\application/1776848241650";
+				html_map="sdk\\\\application/1776848241650";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\bsp/1776855598046";
+				xml_map="sdk\\\\bsp/1776855598046";
+				html_map="sdk\\\\bsp/1776855598046";
+				html_format="UnisimStatsStyle";
+			}
+		);
+     }
+);

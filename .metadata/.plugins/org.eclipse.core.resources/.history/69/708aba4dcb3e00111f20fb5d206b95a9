@@ -1,0 +1,90 @@
+/*
+ * i2c_full_write_read.c
+
+ *
+ *  Created on: 22-Apr-2026
+ *      Author: Chandan
+ */
+
+#define EEPROM_SIZE   256     // change based on your chip
+#define PAGE_SIZE     16
+
+
+#include "xiic.h"
+#include "xparameters.h"
+#include "xil_printf.h"
+#include "ii2c.h"
+
+XIic IicInstance;
+
+int IIC_Init_1()
+{
+    int Status;
+
+    Status = XIic_Initialize(&IicInstance, XPAR_IIC_0_DEVICE_ID);
+    if (Status != XST_SUCCESS)
+        return XST_FAILURE;
+
+    XIic_Start(&IicInstance);
+
+    return XST_SUCCESS;
+}
+
+
+void EEPROM_Write_All(u8 dev_addr)
+{
+    u8 buffer[PAGE_SIZE];
+
+    for (u16 addr = 0; addr < EEPROM_SIZE; addr ++)
+    {
+        // Fill data pattern (example)
+        for (int i = 0; i < PAGE_SIZE; i++)
+        {
+            buffer[i] = (addr + i) & 0xFF;  // pattern data
+        }
+
+        EEPROM_Write(dev_addr, addr, buffer, PAGE_SIZE);
+
+        usleep(5000); // EEPROM write delay (~5ms)
+    }
+
+    xil_printf("Full EEPROM Write Done\r\n");
+}
+
+void EEPROM_Read_All(u8 dev_addr)
+{
+    u8 buffer[PAGE_SIZE];
+
+    for (u16 addr = 0; addr < EEPROM_SIZE; addr += PAGE_SIZE)
+    {
+        EEPROM_Read(dev_addr, addr, buffer, PAGE_SIZE);
+
+        xil_printf("Addr 0x%04X: ", addr);
+
+        for (int i = 0; i < PAGE_SIZE; i++)
+        {
+            xil_printf("%02X ", buffer[i]);
+        }
+
+        xil_printf("\r\n");
+    }
+
+    xil_printf("Full EEPROM Read Done\r\n");
+}
+
+void IIC_Full_Run()
+{
+    IIC_Init_1();
+
+    xil_printf("Writing Full EEPROM...\r\n");
+    EEPROM_Write_All(0x50);
+
+    sleep(1);
+
+    xil_printf("Reading Full EEPROM...\r\n");
+    EEPROM_Read_All(0x50);
+}
+
+
+
+

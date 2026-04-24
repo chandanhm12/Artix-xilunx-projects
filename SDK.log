@@ -1,0 +1,607 @@
+14:25:45 INFO  : Registering command handlers for SDK TCF services
+14:25:47 INFO  : Launching XSCT server: xsct.bat -interactive D:\Xilunx_project\Somsheker_bit_file\Integration\temp_xsdb_launch_script.tcl
+14:25:51 INFO  : XSCT server has started successfully.
+14:25:52 INFO  : Successfully done setting XSCT server connection channel  
+14:25:52 INFO  : Successfully done setting SDK workspace  
+14:26:44 INFO  : Project 'integrationn_1' created. You can now create BSPs and application projects targeting this hardware platform.
+17:01:04 INFO  : Registering command handlers for SDK TCF services
+17:01:06 INFO  : Launching XSCT server: xsct.bat -interactive D:\Xilunx_project\Somsheker_bit_file\Integration\temp_xsdb_launch_script.tcl
+17:01:13 INFO  : XSCT server has started successfully.
+17:01:13 INFO  : Successfully done setting XSCT server connection channel  
+17:01:25 INFO  : Successfully done setting SDK workspace  
+09:35:28 INFO  : Registering command handlers for SDK TCF services
+09:35:29 INFO  : Launching XSCT server: xsct.bat -interactive D:\Xilunx_project\Somsheker_bit_file\Integration\temp_xsdb_launch_script.tcl
+09:35:35 INFO  : XSCT server has started successfully.
+09:35:35 INFO  : Successfully done setting XSCT server connection channel  
+09:35:51 INFO  : Successfully done setting SDK workspace  
+09:40:01 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+09:40:02 INFO  : Jtag cable 'Digilent JTAG-SMT2 210251946711' is selected.
+09:40:02 INFO  : 'jtag frequency' command is executed.
+09:40:02 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0' command is executed.
+09:40:04 INFO  : FPGA configured successfully with bitstream "D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit"
+09:40:04 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+09:40:04 INFO  : Context for processor 'microblaze_0' is selected.
+09:40:04 INFO  : Processor reset is completed for 'microblaze_0'.
+09:40:04 INFO  : Context for processor 'microblaze_0' is selected.
+09:40:04 INFO  : The application 'D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf' is downloaded to processor 'microblaze_0'.
+09:40:04 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0
+fpga -file D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+dow D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf
+----------------End of Script----------------
+
+09:40:04 INFO  : Memory regions updated for context MicroBlaze #0
+09:40:04 INFO  : Memory regions updated for context MicroBlaze #0
+09:40:04 INFO  : Context for processor 'microblaze_0' is selected.
+09:40:04 INFO  : 'con' command is executed.
+09:40:04 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+con
+----------------End of Script----------------
+
+09:40:04 INFO  : Launch script is exported to file 'D:\Xilunx_project\Somsheker_bit_file\Integration\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_integration_1.elf_on_local.tcl'
+09:40:27 INFO  : Disconnected from the channel tcfchan#1.
+09:40:56 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+09:40:56 INFO  : Jtag cable 'Digilent JTAG-SMT2 210251946711' is selected.
+09:40:56 INFO  : 'jtag frequency' command is executed.
+09:40:56 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0' command is executed.
+09:40:57 INFO  : FPGA configured successfully with bitstream "D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit"
+09:40:57 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+09:40:58 INFO  : Context for processor 'microblaze_0' is selected.
+09:40:58 INFO  : Processor reset is completed for 'microblaze_0'.
+09:40:58 INFO  : Context for processor 'microblaze_0' is selected.
+09:40:58 INFO  : The application 'D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf' is downloaded to processor 'microblaze_0'.
+09:40:58 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0
+fpga -file D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+dow D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf
+----------------End of Script----------------
+
+09:40:58 INFO  : Memory regions updated for context MicroBlaze #0
+09:40:58 INFO  : Memory regions updated for context MicroBlaze #0
+09:40:58 INFO  : Context for processor 'microblaze_0' is selected.
+09:40:58 INFO  : 'con' command is executed.
+09:40:58 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+con
+----------------End of Script----------------
+
+09:40:58 INFO  : Launch script is exported to file 'D:\Xilunx_project\Somsheker_bit_file\Integration\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_integration_1.elf_on_local.tcl'
+09:41:24 INFO  : Disconnected from the channel tcfchan#2.
+16:17:09 INFO  : Registering command handlers for SDK TCF services
+16:17:51 INFO  : Launching XSCT server: xsct.bat -interactive D:\Xilunx_project\Somsheker_bit_file\Integration\temp_xsdb_launch_script.tcl
+16:18:08 INFO  : XSCT server has started successfully.
+16:18:25 INFO  : Successfully done setting XSCT server connection channel  
+16:18:25 INFO  : Successfully done setting SDK workspace  
+16:29:17 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+16:29:18 INFO  : Jtag cable 'Digilent JTAG-SMT2 210251946711' is selected.
+16:29:18 INFO  : 'jtag frequency' command is executed.
+16:29:18 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0' command is executed.
+16:29:19 INFO  : FPGA configured successfully with bitstream "D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit"
+16:29:19 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+16:29:19 INFO  : Context for processor 'microblaze_0' is selected.
+16:29:19 INFO  : Processor reset is completed for 'microblaze_0'.
+16:29:19 INFO  : Context for processor 'microblaze_0' is selected.
+16:29:19 INFO  : The application 'D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf' is downloaded to processor 'microblaze_0'.
+16:29:19 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0
+fpga -file D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+dow D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf
+----------------End of Script----------------
+
+16:29:20 INFO  : Memory regions updated for context MicroBlaze #0
+16:29:20 INFO  : Memory regions updated for context MicroBlaze #0
+16:29:20 INFO  : Context for processor 'microblaze_0' is selected.
+16:29:20 INFO  : 'con' command is executed.
+16:29:20 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+con
+----------------End of Script----------------
+
+16:29:20 INFO  : Launch script is exported to file 'D:\Xilunx_project\Somsheker_bit_file\Integration\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_integration_1.elf_on_local_(1).tcl'
+16:29:46 INFO  : Disconnected from the channel tcfchan#1.
+16:30:03 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+16:30:03 INFO  : Jtag cable 'Digilent JTAG-SMT2 210251946711' is selected.
+16:30:03 INFO  : 'jtag frequency' command is executed.
+16:30:03 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0' command is executed.
+16:30:04 INFO  : FPGA configured successfully with bitstream "D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit"
+16:30:04 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+16:30:04 INFO  : Context for processor 'microblaze_0' is selected.
+16:30:04 INFO  : Processor reset is completed for 'microblaze_0'.
+16:30:05 INFO  : Context for processor 'microblaze_0' is selected.
+16:30:05 INFO  : The application 'D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf' is downloaded to processor 'microblaze_0'.
+16:30:05 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0
+fpga -file D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+dow D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf
+----------------End of Script----------------
+
+16:30:05 INFO  : Memory regions updated for context MicroBlaze #0
+16:30:05 INFO  : Memory regions updated for context MicroBlaze #0
+16:30:05 INFO  : Context for processor 'microblaze_0' is selected.
+16:30:05 INFO  : 'con' command is executed.
+16:30:05 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+con
+----------------End of Script----------------
+
+16:30:05 INFO  : Launch script is exported to file 'D:\Xilunx_project\Somsheker_bit_file\Integration\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_integration_1.elf_on_local_(1).tcl'
+16:30:30 INFO  : Disconnected from the channel tcfchan#2.
+16:30:34 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+16:30:35 INFO  : Jtag cable 'Digilent JTAG-SMT2 210251946711' is selected.
+16:30:35 INFO  : 'jtag frequency' command is executed.
+16:30:35 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0' command is executed.
+16:30:36 INFO  : FPGA configured successfully with bitstream "D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit"
+16:30:36 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+16:30:36 INFO  : Context for processor 'microblaze_0' is selected.
+16:30:36 INFO  : Processor reset is completed for 'microblaze_0'.
+16:30:36 INFO  : Context for processor 'microblaze_0' is selected.
+16:30:36 INFO  : The application 'D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf' is downloaded to processor 'microblaze_0'.
+16:30:36 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0
+fpga -file D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+dow D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf
+----------------End of Script----------------
+
+16:30:36 INFO  : Memory regions updated for context MicroBlaze #0
+16:30:36 INFO  : Memory regions updated for context MicroBlaze #0
+16:30:36 INFO  : Context for processor 'microblaze_0' is selected.
+16:30:36 INFO  : 'con' command is executed.
+16:30:36 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+con
+----------------End of Script----------------
+
+16:30:36 INFO  : Launch script is exported to file 'D:\Xilunx_project\Somsheker_bit_file\Integration\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_integration_1.elf_on_local_(1).tcl'
+16:31:18 INFO  : Disconnected from the channel tcfchan#3.
+16:32:07 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+16:32:07 INFO  : Jtag cable 'Digilent JTAG-SMT2 210251946711' is selected.
+16:32:07 INFO  : 'jtag frequency' command is executed.
+16:32:07 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0' command is executed.
+16:32:08 INFO  : FPGA configured successfully with bitstream "D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit"
+16:32:08 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+16:32:08 INFO  : Context for processor 'microblaze_0' is selected.
+16:32:09 INFO  : Processor reset is completed for 'microblaze_0'.
+16:32:09 INFO  : Context for processor 'microblaze_0' is selected.
+16:32:09 INFO  : The application 'D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf' is downloaded to processor 'microblaze_0'.
+16:32:09 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0
+fpga -file D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+dow D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf
+----------------End of Script----------------
+
+16:32:09 INFO  : Memory regions updated for context MicroBlaze #0
+16:32:09 INFO  : Memory regions updated for context MicroBlaze #0
+16:32:09 INFO  : Context for processor 'microblaze_0' is selected.
+16:32:09 INFO  : 'con' command is executed.
+16:32:09 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+con
+----------------End of Script----------------
+
+16:32:09 INFO  : Launch script is exported to file 'D:\Xilunx_project\Somsheker_bit_file\Integration\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_integration_1.elf_on_local_(1).tcl'
+16:32:16 INFO  : Disconnected from the channel tcfchan#4.
+16:32:39 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+16:32:40 INFO  : Jtag cable 'Digilent JTAG-SMT2 210251946711' is selected.
+16:32:40 INFO  : 'jtag frequency' command is executed.
+16:32:40 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0' command is executed.
+16:32:41 INFO  : FPGA configured successfully with bitstream "D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit"
+16:32:41 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+16:32:41 INFO  : Context for processor 'microblaze_0' is selected.
+16:32:41 INFO  : Processor reset is completed for 'microblaze_0'.
+16:32:41 INFO  : Context for processor 'microblaze_0' is selected.
+16:32:41 INFO  : The application 'D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf' is downloaded to processor 'microblaze_0'.
+16:32:41 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0
+fpga -file D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+dow D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf
+----------------End of Script----------------
+
+16:32:41 INFO  : Memory regions updated for context MicroBlaze #0
+16:32:41 INFO  : Memory regions updated for context MicroBlaze #0
+16:32:42 INFO  : Context for processor 'microblaze_0' is selected.
+16:32:42 INFO  : 'con' command is executed.
+16:32:42 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+con
+----------------End of Script----------------
+
+16:32:42 INFO  : Launch script is exported to file 'D:\Xilunx_project\Somsheker_bit_file\Integration\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_integration_1.elf_on_local_(1).tcl'
+16:32:55 INFO  : Disconnected from the channel tcfchan#5.
+16:34:24 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+16:34:25 INFO  : Jtag cable 'Digilent JTAG-SMT2 210251946711' is selected.
+16:34:25 INFO  : 'jtag frequency' command is executed.
+16:34:25 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0' command is executed.
+16:34:26 INFO  : FPGA configured successfully with bitstream "D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit"
+16:34:26 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+16:34:26 INFO  : Context for processor 'microblaze_0' is selected.
+16:34:26 INFO  : Processor reset is completed for 'microblaze_0'.
+16:34:26 INFO  : Context for processor 'microblaze_0' is selected.
+16:34:26 INFO  : The application 'D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf' is downloaded to processor 'microblaze_0'.
+16:34:26 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0
+fpga -file D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+dow D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf
+----------------End of Script----------------
+
+16:34:26 INFO  : Memory regions updated for context MicroBlaze #0
+16:34:26 INFO  : Memory regions updated for context MicroBlaze #0
+16:34:26 INFO  : Context for processor 'microblaze_0' is selected.
+16:34:26 INFO  : 'con' command is executed.
+16:34:26 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+con
+----------------End of Script----------------
+
+16:34:26 INFO  : Launch script is exported to file 'D:\Xilunx_project\Somsheker_bit_file\Integration\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_integration_1.elf_on_local_(2).tcl'
+16:34:45 INFO  : Disconnected from the channel tcfchan#6.
+16:35:47 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+16:35:48 INFO  : Jtag cable 'Digilent JTAG-SMT2 210251946711' is selected.
+16:35:48 INFO  : 'jtag frequency' command is executed.
+16:35:48 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0' command is executed.
+16:35:49 INFO  : FPGA configured successfully with bitstream "D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit"
+16:35:49 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+16:35:49 INFO  : Context for processor 'microblaze_0' is selected.
+16:35:49 INFO  : Processor reset is completed for 'microblaze_0'.
+16:35:49 INFO  : Context for processor 'microblaze_0' is selected.
+16:35:49 INFO  : The application 'D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf' is downloaded to processor 'microblaze_0'.
+16:35:49 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0
+fpga -file D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+dow D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf
+----------------End of Script----------------
+
+16:35:49 INFO  : Memory regions updated for context MicroBlaze #0
+16:35:49 INFO  : Memory regions updated for context MicroBlaze #0
+16:35:50 INFO  : Context for processor 'microblaze_0' is selected.
+16:35:50 INFO  : 'con' command is executed.
+16:35:50 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+con
+----------------End of Script----------------
+
+16:35:50 INFO  : Launch script is exported to file 'D:\Xilunx_project\Somsheker_bit_file\Integration\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_integration_1.elf_on_local_(2).tcl'
+16:36:13 INFO  : Disconnected from the channel tcfchan#7.
+17:12:49 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+17:12:50 INFO  : Jtag cable 'Digilent JTAG-SMT2 210251946711' is selected.
+17:12:50 INFO  : 'jtag frequency' command is executed.
+17:12:50 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0' command is executed.
+17:12:51 INFO  : FPGA configured successfully with bitstream "D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit"
+17:12:51 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+17:12:51 INFO  : Context for processor 'microblaze_0' is selected.
+17:12:51 INFO  : Processor reset is completed for 'microblaze_0'.
+17:12:51 INFO  : Context for processor 'microblaze_0' is selected.
+17:12:51 INFO  : The application 'D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf' is downloaded to processor 'microblaze_0'.
+17:12:51 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0
+fpga -file D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+dow D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf
+----------------End of Script----------------
+
+17:12:52 INFO  : Memory regions updated for context MicroBlaze #0
+17:12:52 INFO  : Memory regions updated for context MicroBlaze #0
+17:12:52 INFO  : Context for processor 'microblaze_0' is selected.
+17:12:52 INFO  : 'con' command is executed.
+17:12:52 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+con
+----------------End of Script----------------
+
+17:12:52 INFO  : Launch script is exported to file 'D:\Xilunx_project\Somsheker_bit_file\Integration\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_integration_1.elf_on_local_(2).tcl'
+17:13:30 INFO  : Disconnected from the channel tcfchan#8.
+17:25:33 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+17:25:33 INFO  : Jtag cable 'Digilent JTAG-SMT2 210251946711' is selected.
+17:25:33 INFO  : 'jtag frequency' command is executed.
+17:25:33 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0' command is executed.
+17:25:35 INFO  : FPGA configured successfully with bitstream "D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit"
+17:25:35 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+17:25:35 INFO  : Context for processor 'microblaze_0' is selected.
+17:25:35 INFO  : Processor reset is completed for 'microblaze_0'.
+17:25:35 INFO  : Context for processor 'microblaze_0' is selected.
+17:25:35 INFO  : The application 'D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf' is downloaded to processor 'microblaze_0'.
+17:25:35 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0
+fpga -file D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+dow D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf
+----------------End of Script----------------
+
+17:25:35 INFO  : Memory regions updated for context MicroBlaze #0
+17:25:35 INFO  : Memory regions updated for context MicroBlaze #0
+17:25:35 INFO  : Context for processor 'microblaze_0' is selected.
+17:25:35 INFO  : 'con' command is executed.
+17:25:35 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+con
+----------------End of Script----------------
+
+17:25:35 INFO  : Launch script is exported to file 'D:\Xilunx_project\Somsheker_bit_file\Integration\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_integration_1.elf_on_local_(2).tcl'
+17:27:23 INFO  : Disconnected from the channel tcfchan#9.
+17:33:17 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+17:33:18 INFO  : Jtag cable 'Digilent JTAG-SMT2 210251946711' is selected.
+17:33:18 INFO  : 'jtag frequency' command is executed.
+17:33:18 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0' command is executed.
+17:33:19 INFO  : FPGA configured successfully with bitstream "D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit"
+17:33:19 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+17:33:19 INFO  : Context for processor 'microblaze_0' is selected.
+17:33:19 INFO  : Processor reset is completed for 'microblaze_0'.
+17:33:19 INFO  : Context for processor 'microblaze_0' is selected.
+17:33:19 INFO  : The application 'D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf' is downloaded to processor 'microblaze_0'.
+17:33:19 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0
+fpga -file D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+dow D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf
+----------------End of Script----------------
+
+17:33:19 INFO  : Memory regions updated for context MicroBlaze #0
+17:33:19 INFO  : Memory regions updated for context MicroBlaze #0
+17:33:19 INFO  : Context for processor 'microblaze_0' is selected.
+17:33:19 INFO  : 'con' command is executed.
+17:33:19 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+con
+----------------End of Script----------------
+
+17:33:19 INFO  : Launch script is exported to file 'D:\Xilunx_project\Somsheker_bit_file\Integration\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_integration_1.elf_on_local_(3).tcl'
+17:34:08 INFO  : Disconnected from the channel tcfchan#10.
+17:41:58 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+17:41:59 INFO  : Jtag cable 'Digilent JTAG-SMT2 210251946711' is selected.
+17:41:59 INFO  : 'jtag frequency' command is executed.
+17:41:59 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0' command is executed.
+17:42:00 INFO  : FPGA configured successfully with bitstream "D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit"
+17:42:00 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+17:42:00 INFO  : Context for processor 'microblaze_0' is selected.
+17:42:00 INFO  : Processor reset is completed for 'microblaze_0'.
+17:42:00 INFO  : Context for processor 'microblaze_0' is selected.
+17:42:00 INFO  : The application 'D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf' is downloaded to processor 'microblaze_0'.
+17:42:00 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0
+fpga -file D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+dow D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf
+----------------End of Script----------------
+
+17:42:00 INFO  : Memory regions updated for context MicroBlaze #0
+17:42:00 INFO  : Memory regions updated for context MicroBlaze #0
+17:42:00 INFO  : Context for processor 'microblaze_0' is selected.
+17:42:00 INFO  : 'con' command is executed.
+17:42:00 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+con
+----------------End of Script----------------
+
+17:42:00 INFO  : Launch script is exported to file 'D:\Xilunx_project\Somsheker_bit_file\Integration\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_integration_1.elf_on_local_(3).tcl'
+17:42:16 INFO  : Disconnected from the channel tcfchan#11.
+17:42:52 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+17:42:52 INFO  : Jtag cable 'Digilent JTAG-SMT2 210251946711' is selected.
+17:42:52 INFO  : 'jtag frequency' command is executed.
+17:42:52 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0' command is executed.
+17:42:54 INFO  : FPGA configured successfully with bitstream "D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit"
+17:42:54 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+17:42:54 INFO  : Context for processor 'microblaze_0' is selected.
+17:42:54 INFO  : Processor reset is completed for 'microblaze_0'.
+17:42:54 INFO  : Context for processor 'microblaze_0' is selected.
+17:42:54 INFO  : The application 'D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf' is downloaded to processor 'microblaze_0'.
+17:42:54 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0
+fpga -file D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+dow D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf
+----------------End of Script----------------
+
+17:42:54 INFO  : Memory regions updated for context MicroBlaze #0
+17:42:54 INFO  : Memory regions updated for context MicroBlaze #0
+17:42:54 INFO  : Context for processor 'microblaze_0' is selected.
+17:42:54 INFO  : 'con' command is executed.
+17:42:54 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+con
+----------------End of Script----------------
+
+17:42:54 INFO  : Launch script is exported to file 'D:\Xilunx_project\Somsheker_bit_file\Integration\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_integration_1.elf_on_local_(3).tcl'
+17:43:21 INFO  : Disconnected from the channel tcfchan#12.
+17:57:08 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+17:57:08 INFO  : Jtag cable 'Digilent JTAG-SMT2 210251946711' is selected.
+17:57:08 INFO  : 'jtag frequency' command is executed.
+17:57:08 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0' command is executed.
+17:57:09 INFO  : FPGA configured successfully with bitstream "D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit"
+17:57:10 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+17:57:10 INFO  : Context for processor 'microblaze_0' is selected.
+17:57:10 INFO  : Processor reset is completed for 'microblaze_0'.
+17:57:10 INFO  : Context for processor 'microblaze_0' is selected.
+17:57:10 INFO  : The application 'D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf' is downloaded to processor 'microblaze_0'.
+17:57:10 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0
+fpga -file D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+dow D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf
+----------------End of Script----------------
+
+17:57:10 INFO  : Memory regions updated for context MicroBlaze #0
+17:57:10 INFO  : Memory regions updated for context MicroBlaze #0
+17:57:10 INFO  : Context for processor 'microblaze_0' is selected.
+17:57:10 INFO  : 'con' command is executed.
+17:57:10 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+con
+----------------End of Script----------------
+
+17:57:10 INFO  : Launch script is exported to file 'D:\Xilunx_project\Somsheker_bit_file\Integration\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_integration_1.elf_on_local_(3).tcl'
+17:58:07 INFO  : Disconnected from the channel tcfchan#13.
+10:19:22 INFO  : Registering command handlers for SDK TCF services
+10:19:24 INFO  : Launching XSCT server: xsct.bat -interactive D:\Xilunx_project\Somsheker_bit_file\Integration\temp_xsdb_launch_script.tcl
+10:19:32 INFO  : XSCT server has started successfully.
+10:20:00 INFO  : Successfully done setting XSCT server connection channel  
+10:20:00 INFO  : Successfully done setting SDK workspace  
+11:06:44 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+11:06:46 INFO  : Jtag cable 'Digilent JTAG-SMT2 210251946711' is selected.
+11:06:46 INFO  : 'jtag frequency' command is executed.
+11:06:46 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0' command is executed.
+11:06:47 INFO  : FPGA configured successfully with bitstream "D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit"
+11:06:47 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+11:06:47 INFO  : Context for processor 'microblaze_0' is selected.
+11:06:47 INFO  : Processor reset is completed for 'microblaze_0'.
+11:06:47 INFO  : Context for processor 'microblaze_0' is selected.
+11:06:47 INFO  : The application 'D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf' is downloaded to processor 'microblaze_0'.
+11:06:47 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0
+fpga -file D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+dow D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf
+----------------End of Script----------------
+
+11:06:48 INFO  : Memory regions updated for context MicroBlaze #0
+11:06:48 INFO  : Memory regions updated for context MicroBlaze #0
+11:06:48 INFO  : Context for processor 'microblaze_0' is selected.
+11:06:48 INFO  : 'con' command is executed.
+11:06:48 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+con
+----------------End of Script----------------
+
+11:06:48 INFO  : Launch script is exported to file 'D:\Xilunx_project\Somsheker_bit_file\Integration\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_integration_1.elf_on_local_(4).tcl'
+11:07:52 INFO  : Disconnected from the channel tcfchan#1.
+11:10:25 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+11:10:25 INFO  : Jtag cable 'Digilent JTAG-SMT2 210251946711' is selected.
+11:10:25 INFO  : 'jtag frequency' command is executed.
+11:10:25 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0' command is executed.
+11:10:27 INFO  : FPGA configured successfully with bitstream "D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit"
+11:10:27 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+11:10:27 INFO  : Context for processor 'microblaze_0' is selected.
+11:10:27 INFO  : Processor reset is completed for 'microblaze_0'.
+11:10:27 INFO  : Context for processor 'microblaze_0' is selected.
+11:10:27 INFO  : The application 'D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf' is downloaded to processor 'microblaze_0'.
+11:10:27 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0
+fpga -file D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+dow D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf
+----------------End of Script----------------
+
+11:10:27 INFO  : Memory regions updated for context MicroBlaze #0
+11:10:27 INFO  : Memory regions updated for context MicroBlaze #0
+11:10:27 INFO  : Context for processor 'microblaze_0' is selected.
+11:10:27 INFO  : 'con' command is executed.
+11:10:27 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+con
+----------------End of Script----------------
+
+11:10:27 INFO  : Launch script is exported to file 'D:\Xilunx_project\Somsheker_bit_file\Integration\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_integration_1.elf_on_local_(4).tcl'
+11:11:16 INFO  : Disconnected from the channel tcfchan#2.
+11:12:35 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+11:12:36 INFO  : Jtag cable 'Digilent JTAG-SMT2 210251946711' is selected.
+11:12:36 INFO  : 'jtag frequency' command is executed.
+11:12:36 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0' command is executed.
+11:12:37 INFO  : FPGA configured successfully with bitstream "D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit"
+11:12:37 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+11:12:37 INFO  : Context for processor 'microblaze_0' is selected.
+11:12:37 INFO  : Processor reset is completed for 'microblaze_0'.
+11:12:37 INFO  : Context for processor 'microblaze_0' is selected.
+11:12:37 INFO  : The application 'D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf' is downloaded to processor 'microblaze_0'.
+11:12:37 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711" && level==0} -index 0
+fpga -file D:/Xilunx_project/Somsheker_bit_file/Integration/integrationn_1/design_DDR_ALL_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+rst -processor
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+dow D:/Xilunx_project/Somsheker_bit_file/Integration/integration_1/Debug/integration_1.elf
+----------------End of Script----------------
+
+11:12:38 INFO  : Memory regions updated for context MicroBlaze #0
+11:12:38 INFO  : Memory regions updated for context MicroBlaze #0
+11:12:38 INFO  : Context for processor 'microblaze_0' is selected.
+11:12:38 INFO  : 'con' command is executed.
+11:12:38 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "microblaze*#0" && bscan=="USER2"  && jtag_cable_name =~ "Digilent JTAG-SMT2 210251946711"} -index 0
+con
+----------------End of Script----------------
+
+11:12:38 INFO  : Launch script is exported to file 'D:\Xilunx_project\Somsheker_bit_file\Integration\.sdk\launch_scripts\xilinx_c-c++_application_(system_debugger)\system_debugger_using_debug_integration_1.elf_on_local_(4).tcl'
+11:13:45 INFO  : Disconnected from the channel tcfchan#3.
+11:37:22 INFO  : Registering command handlers for SDK TCF services
+11:37:23 INFO  : Launching XSCT server: xsct.bat -interactive D:\Xilunx_project\Somsheker_bit_file\Integration\temp_xsdb_launch_script.tcl
+11:37:30 INFO  : XSCT server has started successfully.
+11:37:30 INFO  : Successfully done setting XSCT server connection channel  
+11:37:43 INFO  : Successfully done setting SDK workspace  

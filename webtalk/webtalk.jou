@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Webtalk v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# 
+# Start of session at: Wed Apr 22 16:30:18 2026
+# Process ID: 11396
+# Current directory: D:/Xilunx_project/Somsheker_bit_file/Integration/webtalk
+# Command line: wbtcv.exe -mode batch -source sdk_webtalk.tcl
+# Log file: D:/Xilunx_project/Somsheker_bit_file/Integration/webtalk/webtalk.log
+# Journal file: D:/Xilunx_project/Somsheker_bit_file/Integration/webtalk\webtalk.jou
+#-----------------------------------------------------------
+source sdk_webtalk.tcl
